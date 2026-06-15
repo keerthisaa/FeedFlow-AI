@@ -1,0 +1,6 @@
+{
+  "name": "FeedFlow",
+  "description": "Personalize Instagram Through Intelligent Automation with intelligent logs, analytics, system health, and custom interest weighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
